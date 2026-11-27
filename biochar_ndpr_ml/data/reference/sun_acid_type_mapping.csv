@@ -1,7 +1,0 @@
-sun_code,acid_type,status,evidence
-1,sun_code_1,unknown,"Only HA-Fe3O4/BC (humic acid/Fe3O4 composite, 3.4 mol/L, 60 C). Check Sun et al. SI."
-2,sun_code_2,unknown,"Only ASBB (6.4 mol/L, 25 C). Check Sun et al. SI."
-3,sun_code_3,unknown,"PB-700-20, PS700, LZ-P (14.6 mol/L), P-DIBC. 'P' names and 14.6 mol/L (~conc. H3PO4) hint at a phosphoric/phosphorus reagent but code 4 also carries PO4 names. Check SI."
-4,H3PO4,inferred - verify,"Samples named *-PO4 (BC-400-PO4, WHBC-PO4, BDC/MoS2-PO4) and PB300/450/600 phosphoric activation."
-5,HNO3,inferred - verify,"Oxidised biochars (*_ox, *-AO = acid-oxidised, NAC, GP-C-OX) at 4.5-8 mol/L and 70-90 C: typical nitric-acid oxidation conditions. Includes WH-AO (possibly water hyacinth)."
-6,sun_code_6,unknown,"550-OBC, HAC, PMBC-H+ ('H+' and 'HAC' may indicate HCl). Check SI."

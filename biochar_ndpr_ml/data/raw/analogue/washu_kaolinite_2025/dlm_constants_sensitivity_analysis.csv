@@ -1,7 +1,0 @@
-REE,Surface complex,Ionic radii (A),Hydrolysis constant,logK,logK_uncertainty_positive ,logK_uncertainty_negative,Notes
-Nd,A) >SOREE2+,0.99,-8.18,-5.5,0.5,1,
-Dy,A) >SOREE2+,0.91,-7.59,-4.5,0.3,0.5,
-Yb,A) >SOREE2+,0.86,-7.24,-3.9,0.3,0.4,
-Nd,B) >SOREEOH+,0.99,-8.18,-11.2,0.5,100,Negative uncertainty bar extends to negative infinity
-Dy,B) >SOREEOH+,0.91,-7.59,-9.5,0.2,0.2,
-Yb,B) >SOREEOH+,0.86,-7.24,-8.9,0.1,0.2,
