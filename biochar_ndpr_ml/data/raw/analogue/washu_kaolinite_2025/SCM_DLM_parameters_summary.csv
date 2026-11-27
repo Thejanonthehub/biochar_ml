@@ -1,0 +1,32 @@
+Reaction,Variable,Value,Measurement Unit,Notes
+,Kaolinite loading,0.2,g/L,
+,BET surface area,21.5,m2 BET surface area/g,
+,Edge surface area/BET surface area,0.4,,
+,Edge surface area,8.6,m2 edge surface area/g,
+,Edge site density,8.2,sites/nm2 edge surface area,
+,Avogadro's number,6.00E+23,sites/mol,
+,Concentration of edge sites (TOT >S),23.4,umol/L,
+,Cation exchange capacity,22.5,meq/kg,
+,Concentration of ion exchange sites (TOT >X),4.5,ueq/L,
+>XNa + H+ = >XH +Na+ ,Gaines-Thomas coefficient (logK_GT),-2.3,,Activity of surface complexes in Thomas-Gaines coefficients is expressed as a surface coverage fraction
+2>XNa + Ca2+ = >X2Ca +2Na+,Gaines-Thomas coefficient (logK_GT),-2.2,,
+2>XNa + Nd3+ = >X3Nd +3Na+ ,Gaines-Thomas coefficient (logK_GT),-1.6,,
+2>XNa + Dy3+ = >X3Dy +3Na+ ,Gaines-Thomas coefficient (logK_GT),-1.7,,
+2>XNa + Yb3+ = >X3Yb +3Na+ ,Gaines-Thomas coefficient (logK_GT),-1.6,,
+>SOH = >SO- + H+,DLM equilibrium constant (logK),-5.7,,Activity of surface complexes in intrinsic equlibrium constants is expressed as a mole fraction
+>SOH + Citrate3- = >SOHCitrate3-,DLM equilibrium constant (logK),11.1,,
+>SOH + H+ + Citrate3- = >SOHHCitrate2-,DLM equilibrium constant (logK),13.5,,
+>SOH + Oxalate2- = >SOHOxalate2-,DLM equilibrium constant (logK),7.6,,
+>SOH + Nd3+ = >SONd2+ + H+,DLM equilibrium constant (logK),-5.5,,
+>SOH + Dy3+ = >SODy2+ + H+,DLM equilibrium constant (logK),-4.5,,
+>SOH + Yb3+ = >SOYb2+ + H+,DLM equilibrium constant (logK),-3.9,,
+>SOH + Nd3+ + H2O= >SONdOH+ + 2H+,DLM equilibrium constant (logK),-11.2,,
+>SOH + Dy3+ + H2O= >SODyOH+ + 2H+,DLM equilibrium constant (logK),-9.5,,
+>SOH + Yb3+ + H2O= >SOYbOH+ + 2H+,DLM equilibrium constant (logK),-8.9,,
+>SOH + Dy3+ + Ox2- = >SOHDyOx+ ,DLM equilibrium constant (logK),9.3,,
+>SOH + Yb3+ + Ox2- = >SOHYbOx+ ,DLM equilibrium constant (logK),9.3,,
+>SOH + Dy3+ + Ox2- = >SODyOx0 + H+ ,DLM equilibrium constant (logK),5,,
+>SOH + Yb3+ + Ox2- = >SOYbOx0 + H+ ,DLM equilibrium constant (logK),5.7,,
+>SOH + Nd3+ + Cit3- + H+ = >SOHNdHCit+,DLM equilibrium constant (logK),15.2,,Excluded
+>SOH + Dy3+ + Cit3- + H+ = >SOHDyHCit+,DLM equilibrium constant (logK),15,,Excluded
+>SOH + YYb3+ + Cit3- + H+ = >SOHYbHCit+,DLM equilibrium constant (logK),15.5,,Excluded

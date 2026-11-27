@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+biochar_ndpr_ml/
+
+# macOS
+.DS_Store
+
+# Large local datasets and archives
+*.zip
