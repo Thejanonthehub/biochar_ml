@@ -1,0 +1,2 @@
+sample_id,batch_id,biochar_id,metal,pyro_temp_C,heat_rate_C_min,hold_time_h,acid_type,acid_conc_mol_L,acid_time_h,acid_temp_C,post_modified,ssa_m2_g,c_wt_pct,o_wt_pct,o_c_mass_ratio,ph_pzc,ph,temp_K,c0_mg_L,ce_mg_L,dose_g_L,qe_mg_g,co_metals,notes
+WH-N2-500-01,B01,WH500-HNO3-2M,Nd,500,10,2,HNO3,2,6,80,1,120,62.0,24.0,,2.8,5.0,298,50,21.3,1.0,,Pr,EXAMPLE ROW - delete before use

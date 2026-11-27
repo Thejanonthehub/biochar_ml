@@ -1,0 +1,212 @@
+{
+  "backend": "catboost",
+  "params": {
+    "learning_rate": 0.04981590552238297,
+    "depth": 5,
+    "l2_leaf_reg": 9.780601164730804,
+    "iterations": 547
+  },
+  "params_source": "Phase 1 search",
+  "A": [
+    {
+      "held_out_REE": "Dy",
+      "model": "Phase 1+2 pooled, with ion descriptors",
+      "R2_log": 0.9389153962607308,
+      "RMSE_log": 0.12252962479879834,
+      "spearman": 0.9787467723298188,
+      "median_factor_error": 1.137654957797888,
+      "bias_log": -0.008721606109218271,
+      "n": 71
+    },
+    {
+      "held_out_REE": "Dy",
+      "model": "Phase 1+2 pooled, no ion descriptors",
+      "R2_log": 0.9272332140495977,
+      "RMSE_log": 0.13373399539474623,
+      "spearman": 0.9787619416644326,
+      "median_factor_error": 1.1542285077172454,
+      "bias_log": -0.026557659258199973,
+      "n": 71
+    },
+    {
+      "held_out_REE": "Dy",
+      "model": "kaolinite only (other 2 REEs)",
+      "R2_log": 0.947141870208468,
+      "RMSE_log": 0.11398064747714688,
+      "spearman": 0.9823437683395093,
+      "median_factor_error": 1.1340655891678184,
+      "bias_log": -0.014618988127936843,
+      "n": 71
+    },
+    {
+      "held_out_REE": "Dy",
+      "model": "Phase 1 only (no Phase 2 data)",
+      "R2_log": -1.2312231880403552,
+      "RMSE_log": 0.7405369457099316,
+      "spearman": 0.9128442249133139,
+      "median_factor_error": 4.982883677147835,
+      "bias_log": 0.6530202273902244,
+      "n": 71
+    },
+    {
+      "held_out_REE": "Dy",
+      "model": "naive: median of other REEs",
+      "R2_log": -0.06109815802932017,
+      "RMSE_log": 0.5106848844093136,
+      "spearman": NaN,
+      "median_factor_error": 2.1607947751592707,
+      "bias_log": -0.12254321832198233,
+      "n": 71
+    },
+    {
+      "held_out_REE": "Nd",
+      "model": "Phase 1+2 pooled, with ion descriptors",
+      "R2_log": 0.7795533732817501,
+      "RMSE_log": 0.20691550850985244,
+      "spearman": 0.9411592879616387,
+      "median_factor_error": 1.48847688936378,
+      "bias_log": 0.16425585416456148,
+      "n": 79
+    },
+    {
+      "held_out_REE": "Nd",
+      "model": "Phase 1+2 pooled, no ion descriptors",
+      "R2_log": 0.8952596161507205,
+      "RMSE_log": 0.14262589885101276,
+      "spearman": 0.9419089418264491,
+      "median_factor_error": 1.2033552864059105,
+      "bias_log": 0.016498078539115134,
+      "n": 79
+    },
+    {
+      "held_out_REE": "Nd",
+      "model": "kaolinite only (other 2 REEs)",
+      "R2_log": 0.9210815302179651,
+      "RMSE_log": 0.12380284978977836,
+      "spearman": 0.9586026424848855,
+      "median_factor_error": 1.1323069046949406,
+      "bias_log": 0.025678625538366168,
+      "n": 79
+    },
+    {
+      "held_out_REE": "Nd",
+      "model": "Phase 1 only (no Phase 2 data)",
+      "R2_log": -1.7753217162416068,
+      "RMSE_log": 0.7341722764744592,
+      "spearman": 0.8991542621473605,
+      "median_factor_error": 4.4986763656375475,
+      "bias_log": 0.676916754769144,
+      "n": 79
+    },
+    {
+      "held_out_REE": "Nd",
+      "model": "naive: median of other REEs",
+      "R2_log": -0.035991492644625867,
+      "RMSE_log": 0.44855882803003033,
+      "spearman": NaN,
+      "median_factor_error": 2.1556873195840587,
+      "bias_log": -0.08360673099119051,
+      "n": 79
+    },
+    {
+      "held_out_REE": "Yb",
+      "model": "Phase 1+2 pooled, with ion descriptors",
+      "R2_log": 0.9148912081517205,
+      "RMSE_log": 0.14866345869637604,
+      "spearman": 0.9804602265652272,
+      "median_factor_error": 1.1500510954054257,
+      "bias_log": -0.00011846102204518498,
+      "n": 69
+    },
+    {
+      "held_out_REE": "Yb",
+      "model": "Phase 1+2 pooled, no ion descriptors",
+      "R2_log": 0.910805194244372,
+      "RMSE_log": 0.15219023996093756,
+      "spearman": 0.9839773494969202,
+      "median_factor_error": 1.1373103610184625,
+      "bias_log": -0.00989307649295793,
+      "n": 69
+    },
+    {
+      "held_out_REE": "Yb",
+      "model": "kaolinite only (other 2 REEs)",
+      "R2_log": 0.9245319846275527,
+      "RMSE_log": 0.13999047411539137,
+      "spearman": 0.9767616069623992,
+      "median_factor_error": 1.1207505669160172,
+      "bias_log": -0.015667235522698275,
+      "n": 69
+    },
+    {
+      "held_out_REE": "Yb",
+      "model": "Phase 1 only (no Phase 2 data)",
+      "R2_log": -0.9074098794213838,
+      "RMSE_log": 0.7037834237196514,
+      "spearman": 0.9273924103163298,
+      "median_factor_error": 4.529370959177077,
+      "bias_log": 0.6163356109033267,
+      "n": 69
+    },
+    {
+      "held_out_REE": "Yb",
+      "model": "naive: median of other REEs",
+      "R2_log": -0.15860762586140287,
+      "RMSE_log": 0.548510835354581,
+      "spearman": NaN,
+      "median_factor_error": 2.1009998230401674,
+      "bias_log": -0.20294532523331657,
+      "n": 69
+    }
+  ],
+  "B": [
+    {
+      "trained_on": "Sun only",
+      "R2_log": 0.8131889222254359,
+      "RMSE_log": 0.25758026635873743,
+      "spearman": 0.8994523118570585,
+      "median_factor_error": 1.4682157424022615,
+      "bias_log": -0.00967281992790565,
+      "n": 509
+    },
+    {
+      "trained_on": "Sun + Phase 1",
+      "R2_log": 0.8456214140963831,
+      "RMSE_log": 0.23415573774885431,
+      "spearman": 0.9182859717314601,
+      "median_factor_error": 1.3794813977448452,
+      "bias_log": -0.03985463879769598,
+      "n": 509
+    },
+    {
+      "trained_on": "Sun + Phase 1 + kaolinite REE",
+      "R2_log": 0.862114315454722,
+      "RMSE_log": 0.22129462458710553,
+      "spearman": 0.917384770210404,
+      "median_factor_error": 1.3581997916366377,
+      "bias_log": -0.0399979274532312,
+      "n": 509
+    }
+  ],
+  "C": [
+    {
+      "trained_on": "Phase 1 only",
+      "R2_log": 0.7575271389501806,
+      "RMSE_log": 0.23482659630162322,
+      "spearman": 0.7968243868054856,
+      "median_factor_error": 1.4724648952123913,
+      "bias_log": -0.027576046648972424,
+      "n": 1636
+    },
+    {
+      "trained_on": "Phase 1 + Phase 2",
+      "R2_log": 0.715980563125378,
+      "RMSE_log": 0.2541497845062825,
+      "spearman": 0.7645450352367088,
+      "median_factor_error": 1.54593267648415,
+      "bias_log": -0.00736501702440332,
+      "n": 1636
+    }
+  ],
+  "cqr_offset_log10": 0.5691201009207951
+}
